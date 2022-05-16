@@ -1,5 +1,3 @@
-### Generating GPG key for signing RPM packages
-
 ```bash
 gpg --gen-key
 ```
